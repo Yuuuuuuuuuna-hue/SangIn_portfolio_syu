@@ -1,0 +1,526 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    height: auto;
+    padding: 7px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-direction: column;
+    position: relative;
+    z-index: 1;
+
+}
+
+div.logo {
+    text-align: center;
+}
+
+.logo img {
+    width: 70%;
+    height: auto;
+    animation: slideRight 1s ease-out;
+
+}
+
+.menu {
+    align-items: center;
+    display: flex;
+    list-style: none;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+    width: 100%;
+    justify-content: space-between;
+
+}
+
+.Hero {
+    position: relative;
+    height: 600px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    margin-top: 13px;
+
+}
+
+.Hero img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    position: absolute;
+    margin-top: 5px;
+
+
+}
+
+.Hero h2,
+.Hero p {
+    position: relative;
+    z-index: 1;
+}
+
+.Hero h2 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.Hero p {
+    font-size: 20px;
+    color: white;
+    margin-bottom: 35px;
+}
+
+.HeroText {
+    animation: fadeUp 4s ease-out;
+    position: relative;
+
+}
+
+.rest {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    padding: 90px 50px 20px;
+    color: #172554;
+
+}
+
+.rest,
+.About,
+.projects_list {
+    background-color: #EFF3FA;
+}
+
+.About img {
+    width: 250px;
+    height: 250px;
+}
+
+.About {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    padding: 10px 50px 30px;
+}
+
+.what,
+.interest,
+.goal {
+    border-left: 1px solid black;
+    padding-left: 10px;
+
+}
+
+.who h1,
+.interest h1,
+.what h1,
+.goal h1 {
+    color: #172554;
+    margin-bottom: 10px;
+
+}
+
+
+.who {
+    margin-bottom: 13px;
+}
+
+.who h1 {
+    margin-bottom: 21px;
+}
+
+.Skiils {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    padding: 10px 50px 50px;
+    color: #172554;
+    background-color: #EFF3FA;
+}
+
+.skiils_1 img {
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: 0px 75px 10px 75px;
+
+
+}
+
+.skiils_list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    background-color: #EFF3FA;
+
+}
+
+.skiils_1 p {
+    font-size: 10px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.skiils_1 h3 {
+    text-align: center;
+}
+
+.Projects,
+.contact {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    padding: 50px 50px 10px;
+    color: #172554;
+    background-color: #EFF3FA;
+
+}
+
+.project1 img,
+.project2 img,
+.project3 img {
+    width: 500px;
+    height: 250px;
+}
+
+.project1,
+.project2 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 0px 36px 50px;
+}
+
+.project3 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 0px 36px 0px;
+}
+
+.project_text {
+    font-size: 20px;
+}
+
+.project_text h3 {
+    margin-bottom: 15px;
+}
+
+.contact_list {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 10px;
+    padding: 0px 50px;
+
+    background-color: #EFF3FA;
+}
+
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideRight {
+    from {
+        opacity: 0;
+        transform: translateX(2000px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+
+/*768px 조절 구간*/
+@media (max-width: 768px) {
+    .logo img {
+        width: 300px;
+    }
+
+    .Hero h2 {
+        font-size: 22px;
+    }
+
+    .Hero p {
+        font-size: 12px;
+    }
+    .rest h1{font-size: 20px;}
+.About {
+    width: 100%;
+    flex-direction: column;
+    gap: 20px;
+}
+.About img {
+    width: 200px;
+    height: 200px;
+}
+
+.who, .what, .goal, .interest {
+    width: 100%;
+}
+
+.Skiils {
+    width: 100%;
+}
+
+.skiils_list{
+    width: 100%;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.skiils_1 img {
+    width: 100%;
+    flex-direction: column;
+    gap: 20px;
+    margin: 0 auto 10px;
+}
+.Projects {
+    width:  100%;
+}
+
+.projects_list {
+    width:  100%;
+    padding: 0 20px;
+}
+
+.project1, .project2, .project3{
+    width: 100%;
+    flex-direction: column;
+    gap: 20px;
+    margin: 0 46px 0 40px;
+    align-items: flex-start;
+}
+
+.project_text h3 {
+    font-size: 15px;
+    padding-bottom: 10px;
+}
+
+.project_text p {
+    font-size: 20px;
+
+}
+.project3 {margin-bottom: 0px;}
+
+
+.project_text h3 {font-size: 17px;}
+.project_text p { font-size: 13px;}
+
+
+.project_text {
+    width: 100%;
+    text-align: left;
+        
+
+}
+.contact {
+    width: 100%;
+}
+
+.contact_list{font-size: 15px;}
+
+.hamburger {display: flex;
+        flex-direction: column;
+        margin: 0 auto;
+
+    }
+
+   .menu {
+    left: 0;
+    width: 100%;
+    background-color: white;
+    margin: 0;
+    padding: 0;
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    font-size: 11px;
+}
+
+.menu.active {
+    display: flex;
+}
+
+.menu li {
+    margin: 0;
+    border-bottom: 1px solid lightgray;
+    width: 100%;
+    text-align: left;
+    padding: 15px 10px 0px;
+
+
+}
+
+.hamburger span {
+    height: 3px;
+    background-color: black;
+    margin: 5px;
+    display: block;
+    width: 25px;
+
+}
+
+}
+
+/*375px 구간 */
+@media (max-width: 375px) {
+    .logo img {
+        width: 300px;
+    }
+
+    .Hero h2 {
+        font-size: 22px;
+    }
+
+    .Hero p {
+        font-size: 12px;
+    }
+    .rest h1{font-size: 20px;}
+.About {
+    width: 100%;
+    flex-direction: column;
+    gap: 20px;
+}
+.About img {
+    width: 200px;
+    height: 200px;
+}
+
+.who, .what, .goal, .interest {
+    width: 100%;
+}
+
+.Skiils {
+    width: 100%;
+}
+
+.skiils_list{
+    width: 100%;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.skiils_1 img {
+    width: 100%;
+    flex-direction: column;
+    gap: 20px;
+    margin: 0 auto 10px;
+}
+.Projects {
+    width:  100%;
+}
+
+.projects_list {
+    width:  100%;
+    padding: 0 20px;
+}
+
+.project1, .project2, .project3{
+    width: 100%;
+    flex-direction: column;
+    gap: 20px;
+    margin: 0 0 40px;
+    
+}
+
+.project1 img, .project2 img, .project3 img
+{width: 100%; height: auto;}
+
+.project_text h3 {
+    font-size: 15px;
+    padding-bottom: 10px;
+}
+
+.project_text p {
+    font-size: 10px;
+}
+.project3 {margin-bottom: 0px;}
+
+
+.project_text h3 {font-size: 17px;}
+.project_text p { font-size: 13px;}
+
+
+.project_text {
+    width: 100%;
+    text-align: left;
+    padding: 0 15px;
+}
+.contact {
+    width: 100%;
+}
+
+.contact_list{font-size: 15px;}
+
+.hamburger {display: flex;
+        flex-direction: column;
+        margin: 0 auto;
+
+    }
+
+   .menu {
+    left: 0;
+    width: 100%;
+    background-color: white;
+    margin: 0;
+    padding: 0;
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    font-size: 11px;
+}
+
+.menu.active {
+    display: flex;
+}
+
+.menu li {
+    margin: 0;
+    border-bottom: 1px solid lightgray;
+    width: 100%;
+    text-align: left;
+    padding: 15px 10px 0px;
+
+
+}
+
+.hamburger span {
+    height: 3px;
+    background-color: black;
+    margin: 5px;
+    display: block;
+    width: 25px;
+
+}
+}
